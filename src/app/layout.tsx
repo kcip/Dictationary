@@ -5,8 +5,9 @@ import './globals.css';
 const geist = Geist({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Dictationary',
-  description: 'Look up words, save them, build your vocabulary.',
+  title: 'Scattercategories — the letter & list party game',
+  description:
+    'Roll a random letter, start the timer, and race to name something in every category. A free Scattergories-style party game.',
 };
 
 export default function RootLayout({
